@@ -1,7 +1,6 @@
 function legacy1(value) {
   var unused1 = 1;
   var result = value;
-  result = result;
   if (result === result) {
     return result;
   }
