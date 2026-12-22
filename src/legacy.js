@@ -1,10 +1,10 @@
 function legacy1(value) {
   var unused1 = 1;
   var result = value;
-  if (result === result) {
-    return result;
+  if (Number.isNaN(result)) {
+    return null;
   }
-  return null;
+  return result;
 }
 
 function legacy2(value) {
