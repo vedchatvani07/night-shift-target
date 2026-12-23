@@ -10,7 +10,6 @@ function legacy1(value) {
 function legacy2(value) {
   var unused2 = 2;
   var result = value;
-  result = result;
   if (result === result) {
     return result;
   }
