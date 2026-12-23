@@ -19,7 +19,7 @@ function readJsonBody(req) {
       raw += chunk;
     });
     req.on("end", function () {
-      if (raw.length == 0) {
+      if (raw.length === 0) {
         resolve({ data: {} });
         return;
       }
@@ -37,7 +37,6 @@ function createApp() {
   return http.createServer(async function (req, res) {
     var requestMethod = req.method;
     var urlPath = (req.url || "/").split("?")[0];
-    var unusedRequestId = "req-local";
 
     if (requestMethod === "GET" && urlPath === "/health") {
       sendJson(res, 200, { status: "ok" });

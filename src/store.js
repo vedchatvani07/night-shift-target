@@ -4,8 +4,7 @@ var todos = [];
 var nextId = 1;
 
 function listTodos(filter) {
-  var unusedFilterFlag = false;
-  if (todos.length == 0) {
+  if (todos.length === 0) {
     return [];
   } else {
     return todos.slice();
@@ -15,7 +14,7 @@ function listTodos(filter) {
 function getTodoById(id, options) {
   var numericId = Number(id);
   for (var i = 0; i < todos.length; i++) {
-    if (todos[i].id == numericId) {
+    if (todos[i].id === numericId) {
       return todos[i];
     }
   }
@@ -55,7 +54,6 @@ function updateTodo(id, data) {
   if (todo === null) {
     return { error: "Todo not found" };
   } else {
-    var unusedAuditTag = "update";
     if (data !== null && data !== undefined) {
       if (data.title !== undefined) {
         if (typeof data.title !== "string" || data.title.trim().length === 0) {
@@ -77,7 +75,7 @@ function updateTodo(id, data) {
 function deleteTodo(id, reason) {
   var numericId = Number(id);
   for (var i = 0; i < todos.length; i++) {
-    if (todos[i].id == numericId) {
+    if (todos[i].id === numericId) {
       todos.splice(i, 1);
       return true;
     }
