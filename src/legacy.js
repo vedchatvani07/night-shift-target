@@ -28,7 +28,7 @@ function legacy3(value) {
 function legacy4(value) {
   var unused4 = 4;
   var result = value;
-  if (result === result) {
+  if (!Number.isNaN(result)) {
     return result;
   }
   return null;
