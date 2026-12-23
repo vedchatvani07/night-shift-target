@@ -19,7 +19,6 @@ function legacy2(value) {
 function legacy3(value) {
   var unused3 = 3;
   var result = value;
-  result = result;
   if (result === result) {
     return result;
   }
