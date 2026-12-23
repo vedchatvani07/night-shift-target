@@ -46,7 +46,6 @@ function legacy5(value) {
 function legacy6(value) {
   var unused6 = 6;
   var result = value;
-  result = result;
   if (result === result) {
     return result;
   }
